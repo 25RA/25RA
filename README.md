@@ -1,165 +1,133 @@
-<!-- Save this file as README.md inside a repo named exactly "25RA" (same as your username) -->
+<img src="assets/header-terminal-final.svg" width="100%" alt="Aanchal Rajawat: computer science, software engineering, AI/ML and research"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0b1a,50:4c1d95,100:8b5cf6&height=200&section=header&text=Aanchal%20Rajawat&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Engineering%20%7C%20Data%20Science%20%7C%20Applied%20AI%20Research&descSize=17&descColor=c4b5fd&descAlignY=60" width="100%" alt="Aanchal Rajawat banner"/>
+<p align="center">
+<a href="mailto:aanchal25rajawat@gmail.com"><img src="https://img.shields.io/badge/Email-238636?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://linkedin.com/in/aanchal-rajawat"><img src="https://img.shields.io/badge/LinkedIn-238636?style=for-the-badge" alt="LinkedIn"/></a>
+</p>
 
-<div align="center">
+A model that scores well in a notebook is only the beginning. I'm a final-year B.Tech CSE student at **IIIT Naya Raipur**, working across software, data and machine learning to build complete systems, test where they break and explore the research questions that follow.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+intelligent%2C+data-driven+systems;Curious+about+AI%2C+focused+on+real-world+impact;Turning+ideas+into+intelligent+solutions)](https://github.com/25RA)
+## Experience
 
-<a href="mailto:aanchal25rajawat@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://linkedin.com/in/aanchal-rajawat"><img src="https://img.shields.io/badge/LinkedIn-4C1D95?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/25RA"><img src="https://img.shields.io/badge/GitHub-1E1B4B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+**ML Engineering Intern, FlyRank.ai** (Jul to Aug 2026)<br/>
+Built a triage pipeline over 30,000+ URLs and 79M+ search and analytics log rows. Its Random Forest reached 56% Precision@50, 40 points above the heuristic rules.
 
-</div>
+**IT Intern, Industrial Data Analytics, Grasim Industries** (May to Jul 2025)<br/>
+Cleaned and analysed 10K+ manufacturing records in Python, and built dashboards and reports.
 
-<br/>
-
-<table align="center">
-<tr>
-<td align="center">🎓<br/><b>Final Year B.Tech</b><br/>CSE @ IIIT Naya Raipur</td>
-<td align="center">🔬<br/><b>Research</b><br/>Springer LNNS · ICST 2026</td>
-<td align="center">🧠<br/><b>AI/ML Projects</b><br/>End-to-end systems</td>
-<td align="center">🏆<br/><b>Hackathons</b><br/>Winner · Finalist · Top 20</td>
-</tr>
-</table>
-
----
-
-## 👩‍💻 About Me
-
-I'm a final-year B.Tech student at **IIIT Naya Raipur**, passionate about building intelligent, data-driven systems through **Machine Learning, AI Engineering and distributed data processing**. I enjoy translating real-world problems into scalable, impactful solutions, from predictive ML pipelines to AI-powered planning systems.
-
-> 💜 *"Curious about AI, focused on real-world impact."*
-
----
-
-## 💼 Experience
-
-| Role | Where | When | Highlights |
-|------|-------|------|------------|
-| **ML Engineering Intern** | **FlyRank.ai** | Jul – Aug 2026 | Predictive triage pipeline over **30,000+ URLs** and **79M+ GSC/GA4 logs**; found **16,200+ decaying URLs**; Random Forest hit **56.0% Precision@50** (**+40 pp** over heuristics) with leakage-resistant `GroupShuffleSplit` |
-| **IT Intern, Industrial Data Analytics** | **Grasim Industries** (Aditya Birla Group) | May – Jul 2025 | Analyzed **10K+ manufacturing records** with Python: preprocessing, feature engineering, EDA, dashboards and reports |
-
----
-
-## 🚀 Featured Projects
+## Projects
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### 🗓️ [Dayfold](https://github.com/25RA/Dayfold)
-**AI Chief of Staff for everyday decisions**
-
-Hybrid planning architecture: **Gemini** intent extraction + a deterministic scheduling engine that turns messy requests into constraint-aware daily schedules. Includes approval-gated actions with **SHA-256 payload integrity**, idempotent execution and What-If simulations.
-
-![Python](https://img.shields.io/badge/Python-4C1D95?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-5B21B6?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-6D28D9?style=flat-square&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-7C3AED?style=flat-square&logo=typescript&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8B5CF6?style=flat-square&logo=googlegemini&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-### 💳 [CardVista](https://github.com/25RA/CardVista)
-**Customer intelligence & benefit recommendation engine**
-
-Credit-card analytics pipeline with customer value scoring (**CV-EOS**), lifestyle profiling, segmentation and personalized benefit recommendations, served through a modular **FastAPI** backend (Customer 360, profiling, recommendation APIs).
-
-![Python](https://img.shields.io/badge/Python-4C1D95?style=flat-square&logo=python&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-5B21B6?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-6D28D9?style=flat-square&logo=pandas&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-7C3AED?style=flat-square&logo=mysql&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-8B5CF6?style=flat-square&logo=fastapi&logoColor=white)
-
+<td colspan="2" valign="top">
+<h3>🗓️ <a href="https://github.com/25RA/Dayfold">Dayfold</a></h3>
+<p><b>AI Chief of Staff for everyday decisions</b></p>
+<p><b>Gemini</b> reads the intent and a <b>deterministic Python engine</b> builds the schedule, with focus blocks, breaks and buffers. Nothing changes until you approve it, checked by a <b>SHA-256 payload hash</b>. Includes voice input, What-If simulations and an audit trail.</p>
+<p>
+<img src="https://img.shields.io/badge/Python-134E4A?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/FastAPI-115E59?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/React-0F766E?style=flat-square&logo=react&logoColor=white" alt="React"/>
+<img src="https://img.shields.io/badge/TypeScript-0D7A72?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/Gemini-0E7490?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
+<img src="https://img.shields.io/badge/Redis-134E4A?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
+</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-### 🛸 [AirShield](https://github.com/25RA/AirShield)
-**AI system for detecting malicious drones**
-
-Computer-vision pipeline for detecting and tracking drones, with a web dashboard for live monitoring.
-
-![YOLOv8](https://img.shields.io/badge/YOLOv8-4C1D95?style=flat-square)
-![DeepSORT](https://img.shields.io/badge/DeepSORT-5B21B6?style=flat-square)
-![CNN](https://img.shields.io/badge/CNN-6D28D9?style=flat-square)
-![Flask](https://img.shields.io/badge/Flask-7C3AED?style=flat-square&logo=flask&logoColor=white)
-![Leaflet](https://img.shields.io/badge/Leaflet.js-8B5CF6?style=flat-square&logo=leaflet&logoColor=white)
-
+<h3>💊 <a href="https://github.com/25RA?tab=repositories">MediSure Vision</a></h3>
+<p><b>Pharmaceutical blister pack inspection</b></p>
+<p>Medicine classification, defect localization and OCR in one workflow, with <b>leakage-aware data splits</b>. <b>96.19% mAP@0.50</b> on 153 held-out images.</p>
+<p>
+<img src="https://img.shields.io/badge/PyTorch-134E4A?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/DINOv3-115E59?style=flat-square" alt="DINOv3"/>
+<img src="https://img.shields.io/badge/Faster_R--CNN-0F766E?style=flat-square" alt="Faster R-CNN"/>
+<img src="https://img.shields.io/badge/OpenCV-0D7A72?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
+</p>
 </td>
 <td width="50%" valign="top">
-
-### 🎬 [Movie Genre Classification](https://github.com/25RA/Movie-Genre-Classification)
-**Distributed ML on Hadoop & PySpark** · *Springer LNNS*
-
-**MovieLens 32M** pipeline on a 3-node Hadoop (HDFS, YARN) + PySpark cluster with TF-IDF, class balancing and One-vs-Rest Logistic Regression: **91.28% accuracy** vs a 58.44% baseline.
-
-![Hadoop](https://img.shields.io/badge/Hadoop-4C1D95?style=flat-square&logo=apachehadoop&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-5B21B6?style=flat-square&logo=apachespark&logoColor=white)
-![MLlib](https://img.shields.io/badge/MLlib-6D28D9?style=flat-square)
-![Logistic Regression](https://img.shields.io/badge/Logistic%20Regression-7C3AED?style=flat-square)
-
+<h3>🕸️ <a href="https://github.com/25RA?tab=repositories">Edge Reliability GNN</a></h3>
+<p><b>Graph learning under noisy edges</b></p>
+<p>Can a GNN learn to distrust bad connections? Decoy edges raised injected-edge detection on Cora from <b>0.37–0.38 to 0.63–0.67 AUC</b>, but did not beat GCN accuracy.</p>
+<p>
+<img src="https://img.shields.io/badge/PyTorch-134E4A?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/GCN-115E59?style=flat-square" alt="GCN"/>
+<img src="https://img.shields.io/badge/GAT-0F766E?style=flat-square" alt="GAT"/>
+<img src="https://img.shields.io/badge/Ablations-0D7A72?style=flat-square" alt="Ablations"/>
+</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🛸 <a href="https://github.com/25RA/AirShield">AirShield</a></h3>
+<p><b>Aerial threat detection prototype</b></p>
+<p>Two apps: one fuses audio and video predictions into a <b>rule-based threat score</b>, the other detects and tracks drones.</p>
+<p>
+<img src="https://img.shields.io/badge/YOLO11n-134E4A?style=flat-square" alt="YOLO11n"/>
+<img src="https://img.shields.io/badge/MobileNetV2-115E59?style=flat-square" alt="MobileNetV2"/>
+<img src="https://img.shields.io/badge/Flask-0F766E?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
+<img src="https://img.shields.io/badge/Streamlit-0D7A72?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+</p>
+</td>
+<td width="50%" valign="top">
+<h3>💳 <a href="https://github.com/25RA/CardVista">CardVista</a></h3>
+<p><b>Customer intelligence engine (in development)</b></p>
+<p>Card transaction analytics with <b>value scoring (CV-EOS)</b>, lifestyle profiling, segmentation and benefit recommendations.</p>
+<p>
+<img src="https://img.shields.io/badge/Scikit--learn-134E4A?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+<img src="https://img.shields.io/badge/Pandas-115E59?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/SQL-0F766E?style=flat-square" alt="SQL"/>
+<img src="https://img.shields.io/badge/FastAPI-0D7A72?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🎬 <a href="https://github.com/25RA/Distributed-MovieGen">Movie Genre Classification</a></h3>
+<p><b>Distributed ML on Hadoop and PySpark</b></p>
+<p><b>MovieLens 32M</b> pipeline on a <b>3-node cluster</b> with TF-IDF, class balancing and One-vs-Rest Logistic Regression.</p>
+<p>
+<img src="https://img.shields.io/badge/Hadoop-134E4A?style=flat-square&logo=apachehadoop&logoColor=white" alt="Hadoop"/>
+<img src="https://img.shields.io/badge/PySpark-115E59?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark"/>
+<img src="https://img.shields.io/badge/MLlib-0F766E?style=flat-square" alt="MLlib"/>
+</p>
+</td>
+<td width="50%" valign="top">
+<h3>🔍 <a href="https://github.com/25RA/trustlens-ai">TrustLens AI</a></h3>
+<p><b>Computer-generated review detection</b></p>
+<p>Web app and Chrome extension on one API. <b>94.27% test accuracy</b> on a balanced set of 40,410 reviews.</p>
+<p>
+<img src="https://img.shields.io/badge/Next.js-134E4A?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+<img src="https://img.shields.io/badge/FastAPI-115E59?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Scikit--learn-0F766E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+<img src="https://img.shields.io/badge/Chrome_MV3-0D7A72?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome MV3"/>
+</p>
 </td>
 </tr>
 </table>
 
----
+## Publication and achievements
 
-## 📚 Research & Publication
+📄 **Distributed Movie Genre Classification Using Hadoop and PySpark MLlib.** First author, accepted at ICST 2026 (IIT Patna), Springer LNNS.
 
-📄 **Distributed Movie Genre Classification Using Hadoop and PySpark MLlib**
-*Accepted for publication · ICST 2026, IIT Patna · **First Author** · Springer Lecture Notes in Networks and Systems (LNNS)*
+- 🥇 Winner, ICMR National One Health Hackathon (Central Region); presented at Bharat Mandapam, New Delhi
+- 🎯 Finalist, KLEOS 3.0 National Hackathon (ML track)
+- ⭐ Top 20, NALSAR All-India Startup Case Competition (HR track)
+- 📈 Rank 75 of 1,672, HCL GUVI Scholarship Test
+- 🎓 Infosys Springboard Pragati Cohort 9, SheFi Cohort 17
 
----
+## Toolbox
 
-## 🏆 Achievements
-
-- 🥇 **Winner:** ICMR National One Health Hackathon (Central Region), presented at the National One Health Assembly, Bharat Mandapam, New Delhi
-- 🎯 **Finalist:** KLEOS 3.0 National Hackathon (ML Track), D.Y. Patil, Mumbai
-- ⭐ **Top 20:** NALSAR All-India Startup Case Competition (HR Track)
-- 📈 **Rank 75 / 1,672:** HCL GUVI Scholarship Test (340/360)
-- 🎓 **Selected Scholar:** Infosys Springboard Pragati Cohort 9 · SheFi Cohort 17
-
----
-
-## 🛠️ Tech Stack & Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,cpp,mysql,sklearn,tensorflow,pandas,numpy,fastapi,flask,react,ts,opencv,git,jupyter&theme=dark" alt="Tech stack icons"/>
-
-</div>
-
-| | |
+| Area | Tools |
 |---|---|
-| **Languages** | Python · C++ · SQL (MySQL) |
-| **ML & AI** | Scikit-learn · TensorFlow · NLP · RAG · Computer Vision · Feature Engineering · Model Evaluation |
-| **Data Engineering** | Pandas · NumPy · PySpark · Hadoop · Distributed Data Processing |
-| **Frameworks & Tools** | FastAPI · Flask · OpenCV · Git · Jupyter · Matplotlib |
-| **Core CS** | Data Structures · DBMS · OOP · Operating Systems |
+| Software | Python, C++, TypeScript, FastAPI, Flask, React, Next.js, Git |
+| Data | SQL, Pandas, NumPy, PySpark, Hadoop, Matplotlib |
+| ML and AI | Scikit-learn, PyTorch, TensorFlow, OpenCV, NLP, RAG |
+| Core CS | Data structures, DBMS, OOP, operating systems |
 
----
+<img src="assets/footer-terminal.svg" width="100%" alt="Let's connect"/>
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=25RA&show_icons=true&hide_border=true&bg_color=0d0b1a&title_color=A78BFA&icon_color=8B5CF6&text_color=E9D5FF&ring_color=8B5CF6" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=25RA&layout=compact&hide_border=true&bg_color=0d0b1a&title_color=A78BFA&text_color=E9D5FF" alt="Top languages"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=25RA&background=0d0b1a&ring=8B5CF6&fire=A78BFA&currStreakLabel=E9D5FF&sideLabels=C4B5FD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A78BFA&stroke=4C1D95&border=4C1D95" alt="GitHub streak"/>
-
-</div>
-
----
-
-<div align="center">
-
-### *✨ Turning ideas into intelligent solutions. ✨*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,50:4c1d95,100:0d0b1a&height=100&section=footer" width="100%" alt="footer"/>
-
-</div>
+<p align="center">
+<a href="https://linkedin.com/in/aanchal-rajawat"><img src="https://img.shields.io/badge/LinkedIn-238636?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="mailto:aanchal25rajawat@gmail.com"><img src="https://img.shields.io/badge/Email-238636?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
